@@ -2152,6 +2152,108 @@
           "ioValue": 0
         }
       ]
+    },
+    {
+      "atomType": "Export",
+      "x": 0.4,
+      "y": 0.15,
+      "uniqueID": "id-1926",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "Polterzange_Unterteil",
+          "currentEquation": "Polterzange_Unterteil"
+        }
+      ],
+      "type": null,
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "Polterzange_Unterteil"
+    },
+    {
+      "atomType": "Export",
+      "x": 0.4,
+      "y": 0.3,
+      "uniqueID": "id-1932",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "Polterzange_Finger",
+          "currentEquation": "Polterzange_Finger"
+        }
+      ],
+      "type": null,
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "Polterzange_Finger"
+    },
+    {
+      "atomType": "Export",
+      "x": 0.4,
+      "y": 0.75,
+      "uniqueID": "id-1938",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "Polterzange_Koppel",
+          "currentEquation": "Polterzange_Koppel"
+        }
+      ],
+      "type": null,
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "Polterzange_Koppel"
     }
   ],
   "allConnectors": [
@@ -2172,13 +2274,28 @@
     },
     {
       "ap2Name": "geometry",
+      "ap1ID": "id-1360",
+      "ap2ID": "id-1926"
+    },
+    {
+      "ap2Name": "geometry",
       "ap1ID": "id-1707",
       "ap2ID": "id-1907"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-1707",
+      "ap2ID": "id-1932"
     },
     {
       "ap2Name": "Shape3",
       "ap1ID": "id-1848",
       "ap2ID": "id-1913"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-1848",
+      "ap2ID": "id-1938"
     },
     {
       "ap2Name": "Shape2",
