@@ -70,8 +70,8 @@
     },
     {
       "atomType": "CutLayout",
-      "x": 0.8206,
-      "y": 0.7976,
+      "x": 0.8235,
+      "y": 0.8095,
       "uniqueID": "id-1350",
       "name": "Cut Layout",
       "ioValues": [
@@ -104,131 +104,27 @@
       "placements": [
         [
           {
-            "id": 5,
-            "rotate": 270,
-            "translate": {
-              "x": 155.5,
-              "y": 105.5
-            }
-          },
-          {
-            "id": 6,
-            "rotate": 0,
-            "translate": {
-              "x": 125.49000549316406,
-              "y": 346.489990234375
-            }
-          },
-          {
             "id": 0,
-            "rotate": 270,
+            "rotate": 180,
             "translate": {
-              "x": 335.1099853515625,
-              "y": 544.9000244140625
-            }
-          },
-          {
-            "id": 7,
-            "rotate": 90,
-            "translate": {
-              "x": 386.489990234375,
-              "y": 350.3500061035156
+              "x": 130.5,
+              "y": 241.5599822998047
             }
           },
           {
             "id": 1,
             "rotate": 0,
             "translate": {
-              "x": 591.0800170898438,
-              "y": 423.8900146484375
-            }
-          },
-          {
-            "id": 9,
-            "rotate": 90,
-            "translate": {
-              "x": 446.5,
-              "y": 176.8699951171875
-            }
-          },
-          {
-            "id": 8,
-            "rotate": 90,
-            "translate": {
-              "x": 446.5,
-              "y": 80.87998962402344
-            }
-          },
-          {
-            "id": 3,
-            "rotate": 30,
-            "translate": {
-              "x": 42.93573760986328,
-              "y": 554.5869140625
-            }
-          },
-          {
-            "id": 10,
-            "rotate": 0,
-            "translate": {
-              "x": 630,
-              "y": 188.54000854492188
-            }
-          },
-          {
-            "id": 4,
-            "rotate": 180,
-            "translate": {
-              "x": 680.6300048828125,
-              "y": 468.72003173828125
-            }
-          },
-          {
-            "id": 13,
-            "rotate": 270,
-            "translate": {
-              "x": 76.30000305175781,
-              "y": 588.5799560546875
-            }
-          },
-          {
-            "id": 15,
-            "rotate": 240,
-            "translate": {
-              "x": 101.65383911132812,
-              "y": 544.7026977539062
-            }
-          },
-          {
-            "id": 11,
-            "rotate": 90,
-            "translate": {
-              "x": 644.5,
-              "y": 78.05000305175781
-            }
-          },
-          {
-            "id": 14,
-            "rotate": 300,
-            "translate": {
-              "x": 136.1038360595703,
-              "y": 507.4026794433594
+              "x": 216.58999633789062,
+              "y": 351.1000061035156
             }
           },
           {
             "id": 2,
-            "rotate": 210,
+            "rotate": 270,
             "translate": {
-              "x": 692.2843017578125,
-              "y": 264.0230712890625
-            }
-          },
-          {
-            "id": 12,
-            "rotate": 30,
-            "translate": {
-              "x": 450.3673400878906,
-              "y": 501.25384521484375
+              "x": 164.44000244140625,
+              "y": 20.489999771118164
             }
           }
         ]
@@ -2254,6 +2150,74 @@
       "resolution": 96,
       "importIndex": 0,
       "partName": "Polterzange_Koppel"
+    },
+    {
+      "atomType": "Export",
+      "x": 0.8976,
+      "y": 0.7976,
+      "uniqueID": "id-1945",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "HolzGreifer",
+          "currentEquation": "HolzGreifer"
+        }
+      ],
+      "type": null,
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "HolzGreifer"
+    },
+    {
+      "atomType": "Export",
+      "x": 0.8692,
+      "y": 0.6071,
+      "uniqueID": "id-1952",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "HolzGreifer",
+          "currentEquation": "HolzGreifer"
+        }
+      ],
+      "type": null,
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "HolzGreifer"
     }
   ],
   "allConnectors": [
@@ -2266,6 +2230,16 @@
       "ap2Name": "geometry",
       "ap1ID": "id-1347",
       "ap2ID": "id-1350"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-1350",
+      "ap2ID": "id-1945"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-1350",
+      "ap2ID": "id-1952"
     },
     {
       "ap2Name": "Shape 1",
