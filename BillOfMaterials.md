@@ -2,7 +2,4 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|Sechskantschraube M8 x 110 mm (DIN 933) + Stoppmutter M8 + 2 U-Scheiben|3|$0.00||
-|Sechskantschraube M8 x 50 mm (DIN 933) + Stoppmutter M8 + 2 U-Scheiben|2|$0.00||
-|Sechskantschraube M8 x 120 mm (DIN 933) + Stoppmutter M8 + 2 U-Scheiben|2|$0.00||
-|Total: |7|$0.00| |
+|Total: |0|$0.00| |
