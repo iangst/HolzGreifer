@@ -48,8 +48,8 @@
           ]
         },
         {
-          "downwardFaceIndex": 26,
-          "faceCount": 28,
+          "downwardFaceIndex": 23,
+          "faceCount": 25,
           "faceNormal": [
             0,
             0,
@@ -1002,11 +1002,11 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 545
+                  "ioValue": 4000
                 },
                 {
                   "name": "y length",
-                  "ioValue": 450
+                  "ioValue": 2000
                 }
               ]
             },
@@ -1022,11 +1022,11 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 327.5
+                  "ioValue": 0
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 375
+                  "ioValue": 1000
                 },
                 {
                   "name": "zDist",
@@ -1106,6 +1106,54 @@
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.85,
+              "y": 0.68,
+              "uniqueID": "id-1964",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 0
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": 0
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": 337.01
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.85,
+              "y": 0.8,
+              "uniqueID": "id-1970",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 200
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 150
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 0
+                }
+              ]
             }
           ],
           "allConnectors": [
@@ -1135,9 +1183,9 @@
               "ap2ID": "id-1735"
             },
             {
-              "ap2Name": "Shape 1",
+              "ap2Name": "geometry",
               "ap1ID": "id-1735",
-              "ap2ID": "id-1751"
+              "ap2ID": "id-1964"
             },
             {
               "ap2Name": "geometry",
@@ -1158,6 +1206,16 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-1757",
               "ap2ID": "id-1713"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-1964",
+              "ap2ID": "id-1970"
+            },
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-1970",
+              "ap2ID": "id-1751"
             }
           ],
           "fileTypeVersion": 1
@@ -1190,7 +1248,7 @@
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 60
+                  "ioValue": 64
                 }
               ]
             },
