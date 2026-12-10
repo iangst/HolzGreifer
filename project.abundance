@@ -885,8 +885,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.45,
-      "y": 0.4,
+      "x": 0.4543,
+      "y": 0.3762,
       "uniqueID": "id-1326",
       "ioValues": [
         {
@@ -1136,8 +1136,8 @@
     },
     {
       "atomType": "CutLayout",
-      "x": 0.82,
-      "y": 0.8,
+      "x": 0.8206,
+      "y": 0.7976,
       "uniqueID": "id-1350",
       "name": "Cut Layout",
       "ioValues": [
@@ -1318,8 +1318,8 @@
     },
     {
       "atomType": "Output",
-      "x": 0.98,
-      "y": 0.5,
+      "x": 0.9803,
+      "y": 0.4952,
       "uniqueID": "id-191",
       "ioValues": [
         {
