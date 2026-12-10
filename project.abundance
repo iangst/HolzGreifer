@@ -2153,8 +2153,8 @@
     },
     {
       "atomType": "Export",
-      "x": 0.8976,
-      "y": 0.7976,
+      "x": 0.897,
+      "y": 0.8119,
       "uniqueID": "id-1945",
       "ioValues": [
         {
@@ -2218,6 +2218,30 @@
       "resolution": 96,
       "importIndex": 0,
       "partName": "HolzGreifer"
+    },
+    {
+      "atomType": "Rotate",
+      "x": 0.5,
+      "y": 0.5,
+      "uniqueID": "id-1958",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "x-axis degrees",
+          "ioValue": 0
+        },
+        {
+          "name": "y-axis degrees",
+          "ioValue": 0
+        },
+        {
+          "name": "z-axis degrees",
+          "ioValue": 0
+        }
+      ]
     }
   ],
   "allConnectors": [
