@@ -6,37 +6,23 @@
 
 
 
- # Holzgreifer aus 18 mm Multiplex
+ # Polterzange aus 18 mm Multiplex
 
-Nachbau-Idee des rolly toys rollyTimber Loader. Alle Teile werden 2D aus 18 mm Multiplex gefräst (eine Viertelplatte 1250 × 625 mm reicht).
+Holzgreifer (Polterzange) für den rollyTrac Lader, alle Teile 2D aus 18 mm Multiplex gefräst.
+
+## Stand: eine Seite
+- **Unterteil**: Zinke + Pfosten + Lasche in einem Stück. Bohrung A (unterer Fixpunkt, Ø10,5), Bohrung G (Gelenk, Ø8,5), Schlitz für Querriegel.
+- **Finger**: Bogen mit Hebel, dreht um G. Bohrung L für die Koppel, 2 Schlitze für Querstreben.
+- **Koppel**: verbindet den oberen Fixpunkt B am Laderrahmen mit dem Fingerhebel L.
 
 ## Funktion
-- Zwei Greifzangen drehen sich auf je einer M8-Achse.
-- Die Zugstange (Schieber) mit T-Griff ist über zwei Koppeln mit den Zangen verbunden.
-- **Griff hochziehen = Zangen schließen, Griff runterdrücken = Zangen öffnen** (ca. 40 mm Hub, ~30° Öffnung, Maul ca. Ø 200 mm).
+- A = unterer Fixpunkt am Ladearm-Ende
+- G = Gelenk Finger, hier greift auch die Kippstange
+- B = oberer Fixpunkt am Laderrahmen
+- Kippt der Lader das Unterteil nach vorne, hält die Koppel den Finger zurück und die Zange öffnet (ca. 32° bei 15° Kippen).
 
-## Schichtaufbau (von hinten nach vorne, je 18 mm)
-1. Adapterplatte (an den Lader)
-2. Wange hinten
-3. Koppel links + Distanzplatte + 2 Distanzringe
-4. Zangen, Schieber, 2 Führungsblöcke
-5. Koppel rechts + Distanzplatte + 2 Distanzringe
-6. Wange vorne
-
-## Teileliste Holz (16 Teile)
-2× Zange, 2× Koppel, 1× Schieber, 2× Wange, 2× Distanzplatte, 2× Führungsblock, 4× Distanzring, 1× Adapterplatte
-
-## Fräsen
-- Fräser ≤ 6 mm (Bohrungen 8,5 mm, Schlitz 9 mm).
-- Kanten mit Radius 3 mm abrunden (Kinderspielzeug).
-
-## Montage
-- Bewegliche Teile (Zangen, Koppeln, Schieber) leicht anschleifen und mit Wachs/Seife einreiben.
-- Zwischen die beweglichen Lagen je eine dünne M8-Scheibe legen.
-- Stoppmuttern nur so fest anziehen, dass sich alles noch leicht bewegt.
-
-## Achtung: Aufnahme
-Die 4 Bohrungen oben in der Adapterplatte sind Platzhalter. Abstand und Lage an die Aufnahme des rollyTrac Laders anpassen.
+## Offen
+Lage von A, G, B und die Bolzendurchmesser sind Platzhalter. Am Lader nachmessen.
 
 
 
